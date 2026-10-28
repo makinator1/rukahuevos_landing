@@ -1,0 +1,8 @@
+Sube aquí los videos de la sección "Así trabajamos" con estos nombres (MP4, vertical, idealmente < 10 MB cada uno):
+
+  gallinas.mp4      – gallinas libres en el potrero
+  nidos.mp4         – los nidos
+  recoleccion.mp4   – recolección de huevos
+  bandejas.mp4      – preparación de las bandejas
+
+Mientras no estén, la página muestra la foto de las gallinas en su lugar.
